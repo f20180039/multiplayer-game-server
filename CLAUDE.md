@@ -64,16 +64,13 @@ Required frontend env:
 
 ```env
 VITE_BACKEND_URL=http://localhost:4000
+VITE_DEFAULT_THEME=aurora
 VITE_FIREBASE_API_KEY=your-web-api-key
 VITE_FIREBASE_AUTH_DOMAIN=your-project.firebaseapp.com
 VITE_FIREBASE_PROJECT_ID=your-firebase-project-id
 ```
 
 ## Public Hosting Notes
-
-For detailed deployment instructions, see:
-- **Render deployment (recommended)**: [BACKEND_RENDER_GUIDE.md](./BACKEND_RENDER_GUIDE.md) - Step-by-step guide for deploying both frontend and backend on Render
-- **General deployment options**: [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md) - Covers Vercel, Render, and other platforms
 
 Deploy the app as three services:
 
@@ -86,8 +83,6 @@ Production backend env should use the managed Redis URL and the deployed fronten
 ```env
 NODE_ENV=production
 REDIS_URL=rediss://your-managed-redis-url
-UPSTASH_REDIS_REST_URL=https://your-upstash-url.upstash.io
-UPSTASH_REDIS_REST_TOKEN=your-upstash-token
 CORS_ORIGIN=https://your-frontend-domain.com
 FIREBASE_PROJECT_ID=your-firebase-project-id
 FIREBASE_SERVICE_ACCOUNT_JSON={"type":"service_account"...}
@@ -97,6 +92,7 @@ Production frontend env should point at the deployed backend:
 
 ```env
 VITE_BACKEND_URL=https://your-backend-domain.com
+VITE_DEFAULT_THEME=aurora
 VITE_FIREBASE_API_KEY=your-web-api-key
 VITE_FIREBASE_AUTH_DOMAIN=your-project.firebaseapp.com
 VITE_FIREBASE_PROJECT_ID=your-firebase-project-id

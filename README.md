@@ -108,6 +108,7 @@ Create or update `multiplayer-frontend/.env`:
 
 ```env
 VITE_BACKEND_URL=http://localhost:4000
+VITE_DEFAULT_THEME=aurora
 VITE_FIREBASE_API_KEY=your-web-api-key
 VITE_FIREBASE_AUTH_DOMAIN=your-project.firebaseapp.com
 VITE_FIREBASE_PROJECT_ID=your-firebase-project-id
@@ -176,12 +177,13 @@ FIREBASE_PROJECT_ID=your-firebase-project-id
 GOOGLE_APPLICATION_CREDENTIALS=/path/to/serviceAccountKey.json
 ```
 
-Some hosts make file-based secrets awkward. If that happens, update `src/config/firebase.ts` later to read service account JSON from a single environment variable such as `FIREBASE_SERVICE_ACCOUNT_JSON`.
+Some hosts make file-based secrets awkward. The backend also supports `FIREBASE_SERVICE_ACCOUNT_JSON` as a single environment variable containing the service account JSON.
 
 ### Frontend Production Variables
 
 ```env
 VITE_BACKEND_URL=https://your-backend-domain.com
+VITE_DEFAULT_THEME=aurora
 VITE_FIREBASE_API_KEY=your-web-api-key
 VITE_FIREBASE_AUTH_DOMAIN=your-project.firebaseapp.com
 VITE_FIREBASE_PROJECT_ID=your-firebase-project-id
