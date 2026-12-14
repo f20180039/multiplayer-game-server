@@ -41,7 +41,7 @@ Required backend env:
 ```env
 PORT=4000
 REDIS_URL=redis://localhost:6379
-CORS_ORIGIN=http://localhost:5173
+CORS_ORIGIN=http://localhost:5174
 FIREBASE_PROJECT_ID=your-firebase-project-id
 GOOGLE_APPLICATION_CREDENTIALS=./serviceAccountKey.json
 ```
@@ -57,7 +57,7 @@ npm run dev
 Frontend URL:
 
 ```text
-http://localhost:5173
+http://localhost:5174
 ```
 
 Required frontend env:

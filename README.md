@@ -5,6 +5,7 @@ A real-time multiplayer gaming platform where players can sign in with Google or
 ## GitHub Repository
 
 This is a monorepo managed with npm workspaces. The project contains:
+
 - `multiplayer-backend/` - Backend server
 - `multiplayer-frontend/` - Frontend application
 
@@ -75,10 +76,10 @@ npm run dev
 The frontend runs on:
 
 ```text
-http://localhost:5173
+http://localhost:5174
 ```
 
-Open `http://localhost:5173`, enter as a guest or Google user, create a room, then open the room URL in another browser/incognito window to test multiplayer locally.
+Open `http://localhost:5174`, enter as a guest or Google user, create a room, then open the room URL in another browser/incognito window to test multiplayer locally.
 
 ## Environment Setup
 
@@ -89,7 +90,7 @@ Create or update `multiplayer-backend/.env`:
 ```env
 PORT=4000
 REDIS_URL=redis://localhost:6379
-CORS_ORIGIN=http://localhost:5173
+CORS_ORIGIN=http://localhost:5174
 FIREBASE_PROJECT_ID=your-firebase-project-id
 GOOGLE_APPLICATION_CREDENTIALS=./serviceAccountKey.json
 ```
@@ -203,6 +204,7 @@ VITE_FIREBASE_PROJECT_ID=your-firebase-project-id
 This project uses GitHub Actions for CI/CD:
 
 - **CI Workflow**: Runs on all PRs and pushes to main/develop
+
   - Lints frontend code
   - Type-checks TypeScript
   - Builds both backend and frontend
